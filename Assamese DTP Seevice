@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ASSAMESE DTP SERVICE</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Bengali:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Noto Sans Bengali', sans-serif; background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%); }
+        .jumbotron { background: linear-gradient(to right, #667eea 0%, #764ba2 100%); color: white; padding: 2rem; border-radius: 15px; }
+        .navbar-brand { font-weight: bold; color: #ff6b6b !important; }
+        .navbar { background: linear-gradient(to right, #ff9a9e 0%, #fecfef 100%); }
+        .demo-upload { border: 2px dashed #4ecdc4; padding: 20px; text-align: center; background: #f8f9fa; border-radius: 10px; }
+        .demo-preview { margin: 20px 0; }
+        .demo-price { font-weight: bold; color: #45b7d1; }
+        .section-title { text-align: center; color: #2c3e50; }
+        .hero-image { width: 100%; height: auto; max-height: 400px; object-fit: cover; border-radius: 15px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .section-image { width: 100%; max-width: 300px; height: auto; display: block; margin: 20px auto; border-radius: 8px; box-shadow: 0 4px 8px rgba(0,0,0,0.1); }
+        .estimation-note { font-size: 0.9em; color: #7f8c8d; font-style: italic; }
+        .btn-primary { background: linear-gradient(to right, #ff7e5f, #feb47b); border: none; }
+        .btn-success { background: linear-gradient(to right, #56ab2f, #a8e6cf); border: none; }
+        .card { border: none; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border-radius: 10px; }
+        .alert-success { background: linear-gradient(to right, #a8e6cf, #88d8a3); }
+        .list-unstyled li { background: #e8f5e8; margin: 5px 0; padding: 10px; border-radius: 5px; border-left: 4px solid #4ecdc4; }
+    </style>
+</head>
+<body>
+
+<!-- Navigation Menu -->
+<nav class="navbar navbar-expand-lg navbar-dark">
+    <div class="container">
+        <a class="navbar-brand" href="#home">🅰️ ASSAMESE DTP SERVICE</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav ms-auto">
+                <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                <li class="nav-item"><a class="nav-link" href="#services">Services</a></li>
+                <li class="nav-item"><a class="nav-link" href="#upload">Upload & Request</a></li>
+                <li class="nav-item"><a class="nav-link" href="#pricing">Pricing</a></li>
+                <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Home Section (Intro) -->
+<section id="home" class="container mt-4">
+    <div class="jumbotron text-center">
+        <h1 class="section-title">ASSAMESE DTP SERVICE</h1>
+        <p class="text-center">Professional Desktop Publishing in Assamese. Upload images, get typed documents in various formats.</p>
+        <a href="#upload" class="btn btn-primary">Start Your Request</a>
+    </div>
+    <!-- Upload & Request Section (Moved right after Start button) -->
+    <section id="upload" class="container mt-4">
+        <h2 class="section-title">Upload Your Files (Demo)</h2>
+        <p class="text-center text-muted">This is a static demo. In the full site, this form would submit to a server.</p>
+        <form id="uploadForm" class="needs-validation" novalidate>
+            <div class="mb-3">
+                <label class="form-label">Customer Name</label>
+                <input type="text" class="form-control" id="customerName" required>
+            </div>
+            <div class="demo-upload mb-3">
+                <label class="form-label">Upload Files (JPG, PNG, PDF, etc.)</label>
+                <input type="file" class="form-control" multiple accept="image/*,.pdf" required>
+                <p class="text-muted mt-2">Demo: Select files to simulate upload.</p>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Estimated Page Range</label>
+                <select class="form-control" id="pageRange" required>
+                    <option value="">Select Range</option>
+                    <option value="5">1 to 5</option>
+                    <option value="10">6 to 10</option>
+                    <option value="15">11 to 15</option>
+                    <option value="20">16 to 20</option>
+                    <option value="25">21 to 25</option>
+                    <option value="30">26 to 30</option>
+                    <option value="35">31 to 35</option>
+                    <option value="40">36 to 40</option>
+                    <option value="45">41 to 45</option>
+                    <option value="50">46 to 50</option>
+                    <option value="55">51 to 55</option>
+                    <option value="60">56 to 60</option>
+                    <option value="65">61 to 65</option>
+                    <option value="70">66 to 70</option>
+                    <option value="75">71 to 75</option>
+                    <option value="80">76 to 80</option>
+                    <option value="85">81 to 85</option>
+                    <option value="90">86 to 90</option>
+                    <option value="95">91 to 95</option>
+                    <option value="100">96 to 100</option>
+                    <option value="105">101 to 105</option>
+                    <option value="110">106 to 110</option>
+                    <option value="115">111 to 115</option>
+                    <option value="120">116 to 120</option>
+                    <option value="125">121 to 125</option>
+                    <option value="130">126 to 130</option>
+                    <option value="135">131 to 135</option>
+                    <option value="140">136 to 140</option>
+                    <option value="145">141 to 145</option>
+                    <option value="150">146 to 150</option>
+                    <option value="155">151 to 155</option>
+                    <option value="160">156 to 160</option>
+                    <option value="165">161 to 165</option>
+                    <option value="170">166 to 170</option>
+                    <option value="175">171 to 175</option>
+                    <option value="180">176 to 180</option>
+                    <option value="185">181 to 185</option>
+                    <option value="190">186 to 190</option>
+                    <option value="195">191 to 195</option>
+                    <option value="200">196 to 200</option>
+                    <option value="205">201 to 205</option>
+                    <option value="210">206 to 210</option>
+                    <option value="215">211 to 215</option>
+                    <option value="220">216 to 220</option>
+                    <option value="225">221 to 225</option>
+                    <option value="230">226 to 230</option>
+                    <option value="235">231 to 235</option>
+                    <option value="240">236 to 240</option>
+                    <option value="245">241 to 245</option>
+                    <option value="250">246 to 250</option>
+                    <option value="255">251 to 255</option>
+                    <option value="260">256 to 260</option>
+                    <option value="265">261 to 265</option>
+                    <option value="270">266 to 270</option>
+                    <option value="275">271 to 275</option>
+                    <option value="280">276 to 280</option>
+                    <option value="285">281 to 285</option>
+                    <option value="290">286 to 290</option>
+                    <option value="295">291 to 295</option>
+                    <option value="300">296 to 300</option>
+                    <option value="500">301 to 500</option>
+                </select>
+                <small>Rs. 30 per A4 typed page. Estimated Maximum Price based on upper limit of range.</small>
+                <div id="priceDisplay" class="demo-price"> | Estimated Maximum Price: Rs. 150</div>
+                <div id="deliveryDisplay" class="demo-price"> | Probable Delivery Time: 2 days</div>
+                <p class="estimation-note">This is an estimation based upon the maximum number of page on the range. The exact amount would a little bit different from the estimation. Customer would be able to see the exact amount while file would be ready for download.</p>
+            </div>
+            <div class="mb-3">
+                <label class="form-label">Instructions</label>
+                <textarea class="form-control" rows="3"></textarea>
+            </div>
+            <!-- WhatsApp or Email - Must Choose One -->
+            <div class="mb-3">
+                <label class="form-label">Notification Preference (Required)</label>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="notifyMethod" value="whatsapp" id="whatsapp" required>
+                    <label class="form-check-label" for="whatsapp">WhatsApp</label>
+                </div>
+                <div class="form-check">
+                    <input class="form-check-input" type="radio" name="notifyMethod" value="email" id="email" required>
+                    <label class="form-check-label" for="email">Email</label>
+                </div>
+            </div>
+            <div class="row mb-3" id="contactDetails">
+                <div class="col-md-6" id="whatsappField" style="display:none;">
+                    <label class="form-label">WhatsApp Number *</label>
+                    <input type="tel" class="form-control" id="whatsappNum" placeholder="+91-XXXXXXXXXX">
+                </div>
+                <div class="col-md-6" id="emailField" style="display:none;">
+                    <label class="form-label">Email *</label>
+                    <input type="email" class="form-control" id="emailAddr" placeholder="your@email.com">
+                </div>
+            </div>
+            <button type="button" class="btn btn-success" onclick="simulateUpload()">Upload & Calculate (Demo)</button>
+        </form>
+        <div id="uploadResult" class="alert alert-success mt-3" style="display:none;">
+            Upload successful! Redirecting to preview...
+        </div>
+    </section>
+    <!-- Added Image Section: Hero Image (Real Internet Link for Test) -->
+    <div class="text-center mt-5">
+        <img src="https://images.pexels.com/photos/669615/pexels-photo-669615.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Hero Image - Typing on Laptop" class="hero-image">
+    </div>
+    <div class="row mt-4">
+        <div class="col-md-4">
+            <h3 class="text-center">Easy Upload</h3>
+            <p>Upload scanned images or handwriting in JPG/PNG.</p>
+        </div>
+        <div class="col-md-4">
+            <h3 class="text-center">Accurate Typing</h3>
+            <p>Expert typing in Assamese Unicode.</p>
+        </div>
+        <div class="col-md-4">
+            <h3 class="text-center">Secure Payment</h3>
+            <p>Pay only after preview, download instantly.</p>
+        </div>
+    </div>
+    <!-- Image Poster only after Intro (Home) Section - Real Internet Link for Test -->
+    <div class="text-center mt-4">
+        <img src="https://images.pexels.com/photos/267885/pexels-photo-267885.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Home Section Poster - Books" class="section-image">
+    </div>
+
+<!-- Preview Section (Hidden Initially) -->
+<section id="preview" class="container mt-4" style="display:none;">
+    <h2 class="section-title">Preview Your Request (Demo)</h2>
+    <div class="card">
+        <div class="card-body">
+            <h5 class="text-center">Customer: <span id="previewName">Demo User</span></h5>
+            <p class="text-center">Page Range: <span id="previewRange">1 to 5</span> | <span id="previewPrice">Estimated Maximum Price: Rs. 150</span> | <span id="previewDelivery">Probable Delivery Time: 2 days</span> (Rs. 30 per A4 typed page)</p>
+            <p class="text-center">Instructions: Type in Assamese.</p>
+            <p class="text-center">Notify via: <span id="previewNotify">WhatsApp</span></p>
+        </div>
+    </div>
+    <h5 class="section-title">Uploaded Files Preview (Demo)</h5>
+    <div class="row demo-preview">
+        <div class="col-md-3">
+            <img src="https://via.placeholder.com/200x150?text=Sample+Image+1" class="img-thumbnail" alt="Preview">
+            <p class="text-center">demo_image1.jpg</p>
+        </div>
+        <div class="col-md-3">
+            <img src="https://via.placeholder.com/200x150?text=Sample+Image+2" class="img-thumbnail" alt="Preview">
+            <p class="text-center">demo_image2.jpg</p>
+        </div>
+    </div>
+    <div class="text-center">
+        <a href="#pay" class="btn btn-primary mt-3" onclick="showSection('pay')">Proceed to Payment</a>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="container mt-4">
+    <h2 class="section-title">About Us</h2>
+    <p class="text-center">We provide high-quality DTP services specializing in Assamese language. Our team ensures accurate transcription from images to digital formats.</p>
+</section>
+
+<!-- Services Section -->
+<section id="services" class="container mt-4">
+    <h2 class="section-title">Services</h2>
+    <ul class="list-unstyled text-center">
+        <li>Image to Typed Text Conversion</li>
+        <li>Support for Assamese Script</li>
+        <li>Multiple Output Formats: PDF, DOCX, TXT</li>
+        <li>Fast Turnaround</li>
+    </ul>
+</section>
+
+<!-- Pricing Section -->
+<section id="pricing" class="container mt-4">
+    <h2 class="section-title">Pricing</h2>
+    <p class="text-center">Rs. 30 per A4 typed page for Assamese typing.</p>
+    <p class="text-center">Discounts: 10% for 50-100 pages, 15% for 101-200 pages, 18% for 201-300 pages.</p>
+    <p class="text-center">Formats: PDF, Word, TXT.</p>
+</section>
+
+<!-- Payment Section (Demo) -->
+<section id="pay" class="container mt-4" style="display:none;">
+    <h2 class="section-title">Payment (Demo)</h2>
+    <p class="text-center">Total Estimated Maximum Price: Rs. <span id="payAmount">150</span> (Rs. 30 per A4 typed page)</p>
+    <p class="text-center text-muted">This is a static demo. In the full site, integrate Razorpay or similar.</p>
+    <!-- Coupon Code Option -->
+    <div class="mb-3 text-center">
+        <label class="form-label">Redeem Coupon Code (Optional)</label>
+        <input type="text" class="form-control d-inline-block" id="couponCode" placeholder="Enter code e.g., SAVE10" style="width: 300px;">
+        <button type="button" class="btn btn-outline-secondary ms-2" onclick="applyCoupon()">Apply</button>
+        <div id="couponResult" class="mt-2" style="display:none;"></div>
+    </div>
+    <div class="text-center">
+        <button class="btn btn-success" onclick="simulatePayment()">Pay with Razorpay (Demo)</button>
+    </div>
+    <div id="payResult" class="alert alert-success mt-3" style="display:none;">
+        Payment successful! Generating file...
+    </div>
+</section>
+
+<!-- Download Section (Hidden Initially) -->
+<section id="download" class="container mt-4" style="display:none;">
+    <h2 class="section-title">Download Your Typed File (Demo)</h2>
+    <p class="text-center">Payment successful! Download in PDF format below.</p>
+    <p class="text-center text-muted">Demo PDF with placeholder Assamese text.</p>
+    <div class="text-center">
+        <a href="https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf" class="btn btn-success" download>Download Sample PDF</a>
+        <br><br>
+        <a href="#home" class="btn btn-secondary">New Request</a>
+    </div>
+    <!-- Demo Automation for Reminder (Admin Side Simulation) -->
+    <div class="mt-4">
+        <h5 class="section-title">Admin: Upload Typed File & Send Reminder (Demo)</h5>
+        <p class="text-center text-muted">Simulate uploading the final file and auto-sending reminder to customer.</p>
+        <button class="btn btn-info text-center d-block mx-auto" onclick="sendReminder()">Upload & Send Reminder</button>
+        <div id="reminderResult" class="alert alert-info mt-3" style="display:none;"></div>
+    </div>
+</section>
+
+<!-- Contact Section -->
+<section id="contact" class="container mt-4">
+    <h2 class="section-title">Contact</h2>
+    <p class="text-center">Email: info@assamesedtp.com | Phone: +91-123-456-7890</p>
+    <form class="text-center">
+        <div class="mb-3">
+            <label class="form-label">Name</label>
+            <input type="text" class="form-control d-inline-block" style="width: 300px;">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control d-inline-block" style="width: 300px;">
+        </div>
+        <div class="mb-3">
+            <label class="form-label">Message</label>
+            <textarea class="form-control d-inline-block" rows="3" style="width: 300px;"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">Send</button>
+    </form>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+    let currentPrice = 150;
+    let couponDiscount = 0;
+    let basePrice = 150;
+    let discountPercent = 0;
+    let discountAmount = 0;
+    let deliveryDays = 2;
+
+    // Show/hide contact fields based on radio
+    document.querySelectorAll('input[name="notifyMethod"]').forEach(radio => {
+        radio.addEventListener('change', function() {
+            document.getElementById('whatsappField').style.display = this.value === 'whatsapp' ? 'block' : 'none';
+            document.getElementById('emailField').style.display = this.value === 'email' ? 'block' : 'none';
+        });
+    });
+
+    // Dynamic price and delivery calculation based on page range (max pages) with conditional discount
+    document.getElementById('pageRange').addEventListener('change', function() {
+        const maxPages = parseInt(this.value) || 5;
+        basePrice = maxPages * 30;
+        discountPercent = 0;
+        if (maxPages >= 50 && maxPages <= 100) {
+            discountPercent = 0.10;
+        } else if (maxPages >= 101 && maxPages <= 200) {
+            discountPercent = 0.15;
+        } else if (maxPages >= 201 && maxPages <= 300) {
+            discountPercent = 0.18;
+        }
+        discountAmount = Math.round(basePrice * discountPercent);
+        currentPrice = basePrice - discountAmount;
+        // Delivery time calculation
+        if (maxPages <= 10) {
+            deliveryDays = 2;
+        } else if (maxPages <= 30) {
+            deliveryDays = 3;
+        } else if (maxPages <= 50) {
+            deliveryDays = 4;
+        } else if (maxPages <= 100) {
+            deliveryDays = 7;
+        } else if (maxPages <= 200) {
+            deliveryDays = 15;
+        } else if (maxPages <= 300) {
+            deliveryDays = 20;
+        } else {
+            deliveryDays = 30;
+        }
+        const rangeText = this.options[this.selectedIndex].text;
+        let displayText = ` | Estimated Maximum Price: Rs. ${basePrice}`;
+        if (discountPercent > 0) {
+            displayText += ` | Estimated Maximum Price after discount: Rs. ${currentPrice}`;
+        }
+        document.getElementById('priceDisplay').innerHTML = displayText;
+        document.getElementById('deliveryDisplay').innerHTML = ` | Probable Delivery Time: ${deliveryDays} days`;
+    });
+
+    // Simulate upload
+    function simulateUpload() {
+        const form = document.getElementById('uploadForm');
+        const notifyMethod = document.querySelector('input[name="notifyMethod"]:checked');
+        if (!form.checkValidity() || !notifyMethod) {
+            alert('Please fill all required fields, including notification preference and contact detail.');
+            return;
+        }
+        const contactValue = notifyMethod.value === 'whatsapp' ? document.getElementById('whatsappNum').value : document.getElementById('emailAddr').value;
+        if (!contactValue) {
+            alert('Please enter your WhatsApp number or email.');
+            return;
+        }
+        const rangeSelect = document.getElementById('pageRange');
+        const rangeText = rangeSelect.options[rangeSelect.selectedIndex].text;
+        const name = document.getElementById('customerName').value || 'Demo User';
+        document.getElementById('previewName').textContent = name;
+        document.getElementById('previewRange').textContent = rangeText;
+        let previewText = `Estimated Maximum Price: Rs. ${basePrice}`;
+        if (discountPercent > 0) {
+            previewText += ` | Estimated Maximum Price after discount: Rs. ${currentPrice}`;
+        }
+        document.getElementById('previewPrice').innerHTML = previewText;
+        document.getElementById('previewDelivery').innerHTML = `Probable Delivery Time: ${deliveryDays} days`;
+        document.getElementById('previewNotify').textContent = notifyMethod.value.charAt(0).toUpperCase() + notifyMethod.value.slice(1);
+        document.getElementById('payAmount').textContent = currentPrice;
+        // Store for later (simulation)
+        window.orderData = { notifyMethod: notifyMethod.value, contact: contactValue };
+        document.getElementById('uploadResult').style.display = 'block';
+        setTimeout(() => {
+            document.getElementById('upload').style.display = 'none';
+            document.getElementById('preview').style.display = 'block';
+            document.querySelector('#preview').scrollIntoView({ behavior: 'smooth' });
+        }, 1500);
+    }
+
+    // Apply Coupon
+    function applyCoupon() {
+        const code = document.getElementById('couponCode').value.toUpperCase();
+        if (code === 'SAVE10') {
+            couponDiscount = 0.10;
+            const discountedPrice = Math.round(currentPrice * (1 - couponDiscount));
+            document.getElementById('payAmount').textContent = discountedPrice;
+            document.getElementById('couponResult').innerHTML = '<div class="alert alert-success">10% Coupon Applied! New Total: Rs. ' + discountedPrice + '</div>';
+            document.getElementById('couponResult').style.display = 'block';
+        } else {
+            document.getElementById('couponResult').innerHTML = '<div class="alert alert-warning">Invalid Coupon Code</div>';
+            document.getElementById('couponResult').style.display = 'block';
+        }
+    }
+
+    // Simulate payment
+    function simulatePayment() {
+        document.getElementById('payResult').style.display = 'block';
+        setTimeout(() => {
+            document.getElementById('pay').style.display = 'none';
+            document.getElementById('download').style.display = 'block';
+            document.querySelector('#download').scrollIntoView({ behavior: 'smooth' });
+        }, 1500);
+    }
+
+    // Simulate sending reminder (Automation Demo)
+    function sendReminder() {
+        if (!window.orderData) {
+            alert('No order data found. Complete a request first.');
+            return;
+        }
+        const { notifyMethod, contact } = window.orderData;
+        const message = `Reminder: Your typed file is ready for download! Order ID: Demo-\( {Date.now()}. Contact: \){contact}`;
+        // In real app: Integrate WhatsApp API (e.g., Twilio) or EmailJS
+        alert(`Demo Automation: Reminder sent via \( {notifyMethod} to \){contact}\nMessage: ${message}`);
+        document.getElementById('reminderResult').innerHTML = `<div class="alert alert-success">Reminder sent successfully via ${notifyMethod}!</div>`;
+        document.getElementById('reminderResult').style.display = 'block';
+    }
+
+    // Smooth scrolling for anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+
+    // Show specific section
+    function showSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({ behavior: 'smooth' });
+    }
+</script>
+
+</body>
+</html>
